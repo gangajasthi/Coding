@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T10:55:55.678Z",
+  "updatedAt": "2026-12-10T10:56:05.778Z",
   "problems": [
+    {
+      "frontendId": "171",
+      "title": "Excel Sheet Column Number",
+      "slug": "excel-sheet-column-number",
+      "problemName": "0171-excel-sheet-column-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-number/",
+      "folderPath": "leetcode/0171-excel-sheet-column-number/",
+      "readmePath": "leetcode/0171-excel-sheet-column-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0171-excel-sheet-column-number.py",
+          "path": "leetcode/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
+          "sha": "7a773c3e9c51b533392b0289433969049e938fd8",
+          "lastSyncedAt": "2026-12-10T10:56:05.778Z"
+        }
+      ]
+    },
     {
       "frontendId": "319",
       "title": "Bulb Switcher",
