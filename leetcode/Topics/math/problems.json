@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T10:55:34.839Z",
+  "updatedAt": "2026-12-10T10:55:45.550Z",
   "problems": [
+    {
+      "frontendId": "343",
+      "title": "Integer Break",
+      "slug": "integer-break",
+      "problemName": "0343-integer-break",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/integer-break/",
+      "folderPath": "leetcode/0343-integer-break/",
+      "readmePath": "leetcode/0343-integer-break/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0343-integer-break.py",
+          "path": "leetcode/0343-integer-break/0343-integer-break.py",
+          "sha": "b89566cba1c5a8423427093290bc01c12b686b23",
+          "lastSyncedAt": "2026-12-10T10:55:45.550Z"
+        }
+      ]
+    },
     {
       "frontendId": "453",
       "title": "Minimum Moves to Equal Array Elements",
