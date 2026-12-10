@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "two-pointers",
+    "name": "Two Pointers",
+    "tagId": "9"
+  },
+  "updatedAt": "2026-12-10T13:42:20.485Z",
+  "problems": [
+    {
+      "frontendId": "633",
+      "title": "Sum of Square Numbers",
+      "slug": "sum-of-square-numbers",
+      "problemName": "0633-sum-of-square-numbers",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-square-numbers/",
+      "folderPath": "leetcode/0633-sum-of-square-numbers/",
+      "readmePath": "leetcode/0633-sum-of-square-numbers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0633-sum-of-square-numbers.py",
+          "path": "leetcode/0633-sum-of-square-numbers/0633-sum-of-square-numbers.py",
+          "sha": "9e760b3d6160691893fb8ee2c3d8471818a68e70",
+          "lastSyncedAt": "2026-12-10T13:42:20.485Z"
+        }
+      ]
+    }
+  ]
+}
