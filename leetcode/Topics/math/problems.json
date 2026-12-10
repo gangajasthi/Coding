@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T10:55:45.550Z",
+  "updatedAt": "2026-12-10T10:55:55.678Z",
   "problems": [
+    {
+      "frontendId": "319",
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "problemName": "0319-bulb-switcher",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher/",
+      "folderPath": "leetcode/0319-bulb-switcher/",
+      "readmePath": "leetcode/0319-bulb-switcher/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0319-bulb-switcher.py",
+          "path": "leetcode/0319-bulb-switcher/0319-bulb-switcher.py",
+          "sha": "b838407b86162c7a9d8da7c6a1838723dbfe8484",
+          "lastSyncedAt": "2026-12-10T10:55:55.678Z"
+        }
+      ]
+    },
     {
       "frontendId": "343",
       "title": "Integer Break",
