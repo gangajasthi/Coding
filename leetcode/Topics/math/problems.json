@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-10T10:55:22.288Z",
+  "updatedAt": "2026-12-10T10:55:34.839Z",
   "problems": [
     {
       "frontendId": "453",
@@ -24,6 +24,26 @@
           "path": "leetcode/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "9904a07494d3789ec9ba8366d88f224b4282a921",
           "lastSyncedAt": "2026-12-10T10:55:22.288Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "738",
+      "title": "Monotone Increasing Digits",
+      "slug": "monotone-increasing-digits",
+      "problemName": "0738-monotone-increasing-digits",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/monotone-increasing-digits/",
+      "folderPath": "leetcode/0738-monotone-increasing-digits/",
+      "readmePath": "leetcode/0738-monotone-increasing-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0738-monotone-increasing-digits.py",
+          "path": "leetcode/0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
+          "sha": "3dbc63086d2336a6d22703ad9052ef770e1962e3",
+          "lastSyncedAt": "2026-12-10T10:55:34.839Z"
         }
       ]
     }
