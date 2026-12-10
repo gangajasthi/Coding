@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-10T10:57:18.749Z",
+  "updatedAt": "2026-12-10T13:16:41.654Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "leetcode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "9c00d1a38583094a9762e1f0fef9a08786096e4a",
           "lastSyncedAt": "2026-12-10T10:57:18.749Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1015",
+      "title": "Smallest Integer Divisible by K",
+      "slug": "smallest-integer-divisible-by-k",
+      "problemName": "1015-smallest-integer-divisible-by-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/smallest-integer-divisible-by-k/",
+      "folderPath": "leetcode/1015-smallest-integer-divisible-by-k/",
+      "readmePath": "leetcode/1015-smallest-integer-divisible-by-k/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1015-smallest-integer-divisible-by-k.py",
+          "path": "leetcode/1015-smallest-integer-divisible-by-k/1015-smallest-integer-divisible-by-k.py",
+          "sha": "8ebc07532044f6b3c7f5028006354a8683893845",
+          "lastSyncedAt": "2026-12-10T13:16:41.654Z"
         }
       ]
     }
