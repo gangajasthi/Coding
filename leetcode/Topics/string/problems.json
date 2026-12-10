@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T10:56:05.778Z",
+  "updatedAt": "2026-12-10T10:57:18.749Z",
   "problems": [
+    {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "problemName": "0003-longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "folderPath": "leetcode/0003-longest-substring-without-repeating-characters/",
+      "readmePath": "leetcode/0003-longest-substring-without-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0003-longest-substring-without-repeating-characters.py",
+          "path": "leetcode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
+          "sha": "9c00d1a38583094a9762e1f0fef9a08786096e4a",
+          "lastSyncedAt": "2026-12-10T10:57:18.749Z"
+        }
+      ]
+    },
     {
       "frontendId": "171",
       "title": "Excel Sheet Column Number",
