@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T10:55:22.288Z",
+  "updatedAt": "2026-12-12T12:53:51.770Z",
   "problems": [
     {
       "frontendId": "453",
@@ -24,6 +24,26 @@
           "path": "leetcode/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "9904a07494d3789ec9ba8366d88f224b4282a921",
           "lastSyncedAt": "2026-12-10T10:55:22.288Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1672",
+      "title": "Richest Customer Wealth",
+      "slug": "richest-customer-wealth",
+      "problemName": "1672-richest-customer-wealth",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/richest-customer-wealth/",
+      "folderPath": "leetcode/1672-richest-customer-wealth/",
+      "readmePath": "leetcode/1672-richest-customer-wealth/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1672-richest-customer-wealth.py",
+          "path": "leetcode/1672-richest-customer-wealth/1672-richest-customer-wealth.py",
+          "sha": "e6fbc1ca8a700b4e1706ace8ac74afe1765b8ce3",
+          "lastSyncedAt": "2026-12-12T12:53:51.770Z"
         }
       ]
     }
