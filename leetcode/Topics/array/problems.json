@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T12:53:51.770Z",
+  "updatedAt": "2026-12-13T08:43:28.189Z",
   "problems": [
     {
       "frontendId": "453",
@@ -24,6 +24,26 @@
           "path": "leetcode/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "9904a07494d3789ec9ba8366d88f224b4282a921",
           "lastSyncedAt": "2026-12-10T10:55:22.288Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1380",
+      "title": "Lucky Numbers in a Matrix",
+      "slug": "lucky-numbers-in-a-matrix",
+      "problemName": "1380-lucky-numbers-in-a-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/lucky-numbers-in-a-matrix/",
+      "folderPath": "leetcode/1380-lucky-numbers-in-a-matrix/",
+      "readmePath": "leetcode/1380-lucky-numbers-in-a-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1380-lucky-numbers-in-a-matrix.py",
+          "path": "leetcode/1380-lucky-numbers-in-a-matrix/1380-lucky-numbers-in-a-matrix.py",
+          "sha": "d1683227ccdddf69f5f5b890e0729de7372aa3e5",
+          "lastSyncedAt": "2026-12-13T08:43:28.189Z"
         }
       ]
     },
