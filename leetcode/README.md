@@ -5,34 +5,35 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 8 | 1 | 7 | 0 |
+| 9 | 2 | 7 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 2 days | 3 |
+| 2 days | 2 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-12-09 | 2 |
 | 2026-12-10 | 5 |
 | 2026-12-12 | 1 |
+| 2026-12-13 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Math | 6 | 75% |
-| Array | 2 | 25% |
-| Hash Table | 2 | 25% |
-| Binary Search | 1 | 13% |
-| Brainteaser | 1 | 13% |
-| Dynamic Programming | 1 | 13% |
-| Greedy | 1 | 13% |
-| Matrix | 1 | 13% |
-| Pigeonhole Principle | 1 | 13% |
-| Sliding Window | 1 | 13% |
+| Math | 6 | 67% |
+| Array | 2 | 22% |
+| Hash Table | 2 | 22% |
+| String | 2 | 22% |
+| Binary Search | 1 | 11% |
+| Brainteaser | 1 | 11% |
+| Dynamic Programming | 1 | 11% |
+| Greedy | 1 | 11% |
+| Matrix | 1 | 11% |
+| Pigeonhole Principle | 1 | 11% |
 
 ## Topics
 
@@ -48,6 +49,6 @@ Contains topicwise list of solved problems.
 | [Matrix](Topics/matrix/) | 1 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [String](Topics/string/) | 2 |
+| [String](Topics/string/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 1 |
 <!---LeetHub Summary End-->
