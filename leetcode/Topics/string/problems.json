@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-10T10:57:18.749Z",
+  "updatedAt": "2026-12-13T09:03:56.815Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "leetcode/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
           "sha": "7a773c3e9c51b533392b0289433969049e938fd8",
           "lastSyncedAt": "2026-12-10T10:56:05.778Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1844",
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "problemName": "1844-replace-all-digits-with-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-all-digits-with-characters/",
+      "folderPath": "leetcode/1844-replace-all-digits-with-characters/",
+      "readmePath": "leetcode/1844-replace-all-digits-with-characters/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1844-replace-all-digits-with-characters.py",
+          "path": "leetcode/1844-replace-all-digits-with-characters/1844-replace-all-digits-with-characters.py",
+          "sha": "18c6a1bcb2f5ad16ce385a21cae5297a28f18c7b",
+          "lastSyncedAt": "2026-12-13T09:03:56.815Z"
         }
       ]
     }
