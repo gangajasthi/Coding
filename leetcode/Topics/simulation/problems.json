@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-14T10:54:47.914Z",
+  "updatedAt": "2026-12-14T23:56:52.478Z",
   "problems": [
+    {
+      "frontendId": "566",
+      "title": "Reshape the Matrix",
+      "slug": "reshape-the-matrix",
+      "problemName": "0566-reshape-the-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reshape-the-matrix/",
+      "folderPath": "leetcode/0566-reshape-the-matrix/",
+      "readmePath": "leetcode/0566-reshape-the-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0566-reshape-the-matrix.py",
+          "path": "leetcode/0566-reshape-the-matrix/0566-reshape-the-matrix.py",
+          "sha": "9eb2e550fe0872c26a3a842b7100153ba524e1ca",
+          "lastSyncedAt": "2026-12-14T23:56:52.478Z"
+        }
+      ]
+    },
     {
       "frontendId": "832",
       "title": "Flipping an Image",
