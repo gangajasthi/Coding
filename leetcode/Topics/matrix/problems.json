@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-14T09:51:55.381Z",
+  "updatedAt": "2026-12-14T09:52:19.725Z",
   "problems": [
     {
       "frontendId": "1329",
@@ -23,7 +23,7 @@
           "filename": "1329-sort-the-matrix-diagonally.py",
           "path": "leetcode/1329-sort-the-matrix-diagonally/1329-sort-the-matrix-diagonally.py",
           "sha": "ac5f5db5ea5422072e90caa25ec3dd68b8a16d91",
-          "lastSyncedAt": "2026-12-14T09:51:55.381Z"
+          "lastSyncedAt": "2026-12-14T09:52:19.725Z"
         }
       ]
     },
