@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T10:54:47.914Z",
+  "updatedAt": "2026-12-14T13:06:16.349Z",
   "problems": [
     {
       "frontendId": "453",
@@ -104,6 +104,26 @@
           "path": "leetcode/1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.py",
           "sha": "4fea56d33ceffe6a6537773b5c69922260dfd4ca",
           "lastSyncedAt": "2026-12-14T10:13:34.143Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1582",
+      "title": "Special Positions in a Binary Matrix",
+      "slug": "special-positions-in-a-binary-matrix",
+      "problemName": "1582-special-positions-in-a-binary-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/special-positions-in-a-binary-matrix/",
+      "folderPath": "leetcode/1582-special-positions-in-a-binary-matrix/",
+      "readmePath": "leetcode/1582-special-positions-in-a-binary-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1582-special-positions-in-a-binary-matrix.py",
+          "path": "leetcode/1582-special-positions-in-a-binary-matrix/1582-special-positions-in-a-binary-matrix.py",
+          "sha": "378f2c1206edc23cbef3ce4179911c65e7555b3e",
+          "lastSyncedAt": "2026-12-14T13:06:16.349Z"
         }
       ]
     },
