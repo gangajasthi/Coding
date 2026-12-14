@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T13:14:15.410Z",
+  "updatedAt": "2026-12-14T13:21:56.105Z",
   "problems": [
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "leetcode/0048-rotate-image/",
+      "readmePath": "leetcode/0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0048-rotate-image.py",
+          "path": "leetcode/0048-rotate-image/0048-rotate-image.py",
+          "sha": "405cc1787abd0200cf810e365dd9110abd339112",
+          "lastSyncedAt": "2026-12-14T13:21:56.105Z"
+        }
+      ]
+    },
     {
       "frontendId": "453",
       "title": "Minimum Moves to Equal Array Elements",
