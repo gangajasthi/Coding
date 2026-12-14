@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 14 | 5 | 9 | 0 |
+| 15 | 6 | 9 | 0 |
 
 ## Activity
 
@@ -19,20 +19,20 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 5 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
-| 2026-12-14 | 5 |
+| 2026-12-14 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 7 | 50% |
-| Math | 6 | 43% |
-| Matrix | 6 | 43% |
-| Hash Table | 2 | 14% |
-| Sorting | 2 | 14% |
-| String | 2 | 14% |
-| Two Pointers | 2 | 14% |
-| Binary Search | 1 | 7% |
+| Array | 8 | 53% |
+| Matrix | 7 | 47% |
+| Math | 6 | 40% |
+| Binary Search | 2 | 13% |
+| Hash Table | 2 | 13% |
+| Sorting | 2 | 13% |
+| String | 2 | 13% |
+| Two Pointers | 2 | 13% |
 | Bit Manipulation | 1 | 7% |
 | Brainteaser | 1 | 7% |
 
@@ -40,15 +40,15 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 8 |
-| [Binary Search](Topics/binary-search/) | 1 |
+| [Array](Topics/array/) | 9 |
+| [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Math](Topics/math/) | 7 |
-| [Matrix](Topics/matrix/) | 6 |
+| [Matrix](Topics/matrix/) | 7 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
