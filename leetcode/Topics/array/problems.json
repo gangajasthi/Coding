@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T13:06:16.349Z",
+  "updatedAt": "2026-12-14T13:14:15.410Z",
   "problems": [
     {
       "frontendId": "453",
@@ -64,6 +64,26 @@
           "path": "leetcode/1329-sort-the-matrix-diagonally/1329-sort-the-matrix-diagonally.py",
           "sha": "ac5f5db5ea5422072e90caa25ec3dd68b8a16d91",
           "lastSyncedAt": "2026-12-14T09:52:19.725Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1351",
+      "title": "Count Negative Numbers in a Sorted Matrix",
+      "slug": "count-negative-numbers-in-a-sorted-matrix",
+      "problemName": "1351-count-negative-numbers-in-a-sorted-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix/",
+      "folderPath": "leetcode/1351-count-negative-numbers-in-a-sorted-matrix/",
+      "readmePath": "leetcode/1351-count-negative-numbers-in-a-sorted-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1351-count-negative-numbers-in-a-sorted-matrix.py",
+          "path": "leetcode/1351-count-negative-numbers-in-a-sorted-matrix/1351-count-negative-numbers-in-a-sorted-matrix.py",
+          "sha": "8c1ecd3ac2bed408a5f2a06e8ab73fe9f6996473",
+          "lastSyncedAt": "2026-12-14T13:14:15.410Z"
         }
       ]
     },
