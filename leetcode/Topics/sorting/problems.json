@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sorting",
+    "name": "Sorting",
+    "tagId": "61049"
+  },
+  "updatedAt": "2026-12-14T09:51:55.381Z",
+  "problems": [
+    {
+      "frontendId": "1329",
+      "title": "Sort the Matrix Diagonally",
+      "slug": "sort-the-matrix-diagonally",
+      "problemName": "1329-sort-the-matrix-diagonally",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-matrix-diagonally/",
+      "folderPath": "leetcode/1329-sort-the-matrix-diagonally/",
+      "readmePath": "leetcode/1329-sort-the-matrix-diagonally/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1329-sort-the-matrix-diagonally.py",
+          "path": "leetcode/1329-sort-the-matrix-diagonally/1329-sort-the-matrix-diagonally.py",
+          "sha": "ac5f5db5ea5422072e90caa25ec3dd68b8a16d91",
+          "lastSyncedAt": "2026-12-14T09:51:55.381Z"
+        }
+      ]
+    }
+  ]
+}
