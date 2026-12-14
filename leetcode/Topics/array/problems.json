@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T08:43:28.189Z",
+  "updatedAt": "2026-12-14T09:51:55.381Z",
   "problems": [
     {
       "frontendId": "453",
@@ -24,6 +24,26 @@
           "path": "leetcode/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "9904a07494d3789ec9ba8366d88f224b4282a921",
           "lastSyncedAt": "2026-12-10T10:55:22.288Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1329",
+      "title": "Sort the Matrix Diagonally",
+      "slug": "sort-the-matrix-diagonally",
+      "problemName": "1329-sort-the-matrix-diagonally",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-the-matrix-diagonally/",
+      "folderPath": "leetcode/1329-sort-the-matrix-diagonally/",
+      "readmePath": "leetcode/1329-sort-the-matrix-diagonally/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1329-sort-the-matrix-diagonally.py",
+          "path": "leetcode/1329-sort-the-matrix-diagonally/1329-sort-the-matrix-diagonally.py",
+          "sha": "ac5f5db5ea5422072e90caa25ec3dd68b8a16d91",
+          "lastSyncedAt": "2026-12-14T09:51:55.381Z"
         }
       ]
     },
