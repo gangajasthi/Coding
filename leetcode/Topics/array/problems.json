@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T13:21:56.105Z",
+  "updatedAt": "2026-12-14T23:56:52.478Z",
   "problems": [
     {
       "frontendId": "48",
@@ -44,6 +44,26 @@
           "path": "leetcode/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "9904a07494d3789ec9ba8366d88f224b4282a921",
           "lastSyncedAt": "2026-12-10T10:55:22.288Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "566",
+      "title": "Reshape the Matrix",
+      "slug": "reshape-the-matrix",
+      "problemName": "0566-reshape-the-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reshape-the-matrix/",
+      "folderPath": "leetcode/0566-reshape-the-matrix/",
+      "readmePath": "leetcode/0566-reshape-the-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0566-reshape-the-matrix.py",
+          "path": "leetcode/0566-reshape-the-matrix/0566-reshape-the-matrix.py",
+          "sha": "9eb2e550fe0872c26a3a842b7100153ba524e1ca",
+          "lastSyncedAt": "2026-12-14T23:56:52.478Z"
         }
       ]
     },
