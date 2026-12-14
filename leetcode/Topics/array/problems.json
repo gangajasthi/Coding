@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-14T10:03:45.587Z",
+  "updatedAt": "2026-12-14T10:13:34.143Z",
   "problems": [
     {
       "frontendId": "453",
@@ -64,6 +64,26 @@
           "path": "leetcode/1380-lucky-numbers-in-a-matrix/1380-lucky-numbers-in-a-matrix.py",
           "sha": "d1683227ccdddf69f5f5b890e0729de7372aa3e5",
           "lastSyncedAt": "2026-12-13T08:43:28.189Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "problemName": "1572-matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-diagonal-sum/",
+      "folderPath": "leetcode/1572-matrix-diagonal-sum/",
+      "readmePath": "leetcode/1572-matrix-diagonal-sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1572-matrix-diagonal-sum.py",
+          "path": "leetcode/1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.py",
+          "sha": "4fea56d33ceffe6a6537773b5c69922260dfd4ca",
+          "lastSyncedAt": "2026-12-14T10:13:34.143Z"
         }
       ]
     },
