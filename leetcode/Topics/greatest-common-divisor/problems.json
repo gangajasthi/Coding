@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "greatest-common-divisor",
+    "name": "Greatest Common Divisor",
+    "tagId": "98781"
+  },
+  "updatedAt": "2026-12-15T04:47:47.437Z",
+  "problems": [
+    {
+      "frontendId": "1979",
+      "title": "Find Greatest Common Divisor of Array",
+      "slug": "find-greatest-common-divisor-of-array",
+      "problemName": "1979-find-greatest-common-divisor-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/",
+      "folderPath": "leetcode/1979-find-greatest-common-divisor-of-array/",
+      "readmePath": "leetcode/1979-find-greatest-common-divisor-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1979-find-greatest-common-divisor-of-array.py",
+          "path": "leetcode/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.py",
+          "sha": "e6608d24cf2914321eef1e9191ac05ca06ab61a6",
+          "lastSyncedAt": "2026-12-15T04:47:47.437Z"
+        }
+      ]
+    }
+  ]
+}
