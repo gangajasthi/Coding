@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 18 | 7 | 11 | 0 |
+| 19 | 8 | 11 | 0 |
 
 ## Activity
 
@@ -20,38 +20,40 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 7 |
-| 2026-12-15 | 2 |
+| 2026-12-15 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 11 | 61% |
-| Matrix | 9 | 50% |
-| Math | 8 | 44% |
+| Array | 12 | 63% |
+| Math | 9 | 47% |
+| Matrix | 9 | 47% |
 | Binary Search | 2 | 11% |
 | Hash Table | 2 | 11% |
+| Number Theory | 2 | 11% |
 | Simulation | 2 | 11% |
 | Sorting | 2 | 11% |
 | String | 2 | 11% |
 | Two Pointers | 2 | 11% |
-| Bit Manipulation | 1 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 12 |
+| [Array](Topics/array/) | 13 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
+| [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
+| [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
-| [Math](Topics/math/) | 9 |
+| [Math](Topics/math/) | 10 |
 | [Matrix](Topics/matrix/) | 9 |
-| [Number Theory](Topics/number-theory/) | 1 |
+| [Number Theory](Topics/number-theory/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
