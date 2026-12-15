@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "number-theory",
+    "name": "Number Theory",
+    "tagId": "61067"
+  },
+  "updatedAt": "2026-12-15T04:44:46.292Z",
+  "problems": [
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "leetcode/0204-count-primes/",
+      "readmePath": "leetcode/0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0204-count-primes.py",
+          "path": "leetcode/0204-count-primes/0204-count-primes.py",
+          "sha": "a91319914663e70bfe2f1b2b8a440914fcdafaf2",
+          "lastSyncedAt": "2026-12-15T04:44:46.292Z"
+        }
+      ]
+    }
+  ]
+}
