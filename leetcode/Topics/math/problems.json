@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-15T04:44:46.292Z",
+  "updatedAt": "2026-12-15T04:47:47.437Z",
   "problems": [
     {
       "frontendId": "48",
@@ -184,6 +184,26 @@
           "path": "leetcode/1015-smallest-integer-divisible-by-k/1015-smallest-integer-divisible-by-k.py",
           "sha": "8ebc07532044f6b3c7f5028006354a8683893845",
           "lastSyncedAt": "2026-12-10T13:16:41.654Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1979",
+      "title": "Find Greatest Common Divisor of Array",
+      "slug": "find-greatest-common-divisor-of-array",
+      "problemName": "1979-find-greatest-common-divisor-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/",
+      "folderPath": "leetcode/1979-find-greatest-common-divisor-of-array/",
+      "readmePath": "leetcode/1979-find-greatest-common-divisor-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1979-find-greatest-common-divisor-of-array.py",
+          "path": "leetcode/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.py",
+          "sha": "e6608d24cf2914321eef1e9191ac05ca06ab61a6",
+          "lastSyncedAt": "2026-12-15T04:47:47.437Z"
         }
       ]
     }
