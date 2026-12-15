@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-14T13:21:56.105Z",
+  "updatedAt": "2026-12-15T04:44:46.292Z",
   "problems": [
     {
       "frontendId": "48",
@@ -44,6 +44,26 @@
           "path": "leetcode/0171-excel-sheet-column-number/0171-excel-sheet-column-number.py",
           "sha": "7a773c3e9c51b533392b0289433969049e938fd8",
           "lastSyncedAt": "2026-12-10T10:56:05.778Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "204",
+      "title": "Count Primes",
+      "slug": "count-primes",
+      "problemName": "0204-count-primes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/count-primes/",
+      "folderPath": "leetcode/0204-count-primes/",
+      "readmePath": "leetcode/0204-count-primes/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0204-count-primes.py",
+          "path": "leetcode/0204-count-primes/0204-count-primes.py",
+          "sha": "a91319914663e70bfe2f1b2b8a440914fcdafaf2",
+          "lastSyncedAt": "2026-12-15T04:44:46.292Z"
         }
       ]
     },
