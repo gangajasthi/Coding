@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T04:47:47.437Z",
+  "updatedAt": "2026-12-16T13:39:27.453Z",
   "problems": [
     {
       "frontendId": "48",
@@ -244,6 +244,26 @@
           "path": "leetcode/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.py",
           "sha": "e6608d24cf2914321eef1e9191ac05ca06ab61a6",
           "lastSyncedAt": "2026-12-15T04:47:47.437Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2679",
+      "title": "Sum in a Matrix",
+      "slug": "sum-in-a-matrix",
+      "problemName": "2679-sum-in-a-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-in-a-matrix/",
+      "folderPath": "leetcode/2679-sum-in-a-matrix/",
+      "readmePath": "leetcode/2679-sum-in-a-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2679-sum-in-a-matrix.py",
+          "path": "leetcode/2679-sum-in-a-matrix/2679-sum-in-a-matrix.py",
+          "sha": "01f7cd9293c60a83c1763ac6ce4f5c684060c171",
+          "lastSyncedAt": "2026-12-16T13:39:27.453Z"
         }
       ]
     },
