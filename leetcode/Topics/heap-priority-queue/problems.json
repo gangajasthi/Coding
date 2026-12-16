@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "heap-priority-queue",
+    "name": "Heap (Priority Queue)",
+    "tagId": "61050"
+  },
+  "updatedAt": "2026-12-16T13:39:27.453Z",
+  "problems": [
+    {
+      "frontendId": "2679",
+      "title": "Sum in a Matrix",
+      "slug": "sum-in-a-matrix",
+      "problemName": "2679-sum-in-a-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-in-a-matrix/",
+      "folderPath": "leetcode/2679-sum-in-a-matrix/",
+      "readmePath": "leetcode/2679-sum-in-a-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2679-sum-in-a-matrix.py",
+          "path": "leetcode/2679-sum-in-a-matrix/2679-sum-in-a-matrix.py",
+          "sha": "01f7cd9293c60a83c1763ac6ce4f5c684060c171",
+          "lastSyncedAt": "2026-12-16T13:39:27.453Z"
+        }
+      ]
+    }
+  ]
+}
