@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-14T10:54:47.914Z",
+  "updatedAt": "2026-12-17T14:30:27.415Z",
   "problems": [
+    {
+      "frontendId": "476",
+      "title": "Number Complement",
+      "slug": "number-complement",
+      "problemName": "0476-number-complement",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-complement/",
+      "folderPath": "leetcode/0476-number-complement/",
+      "readmePath": "leetcode/0476-number-complement/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0476-number-complement.py",
+          "path": "leetcode/0476-number-complement/0476-number-complement.py",
+          "sha": "1edfa050bbd3d8fe4360c859dfb1600d20ec6274",
+          "lastSyncedAt": "2026-12-17T14:30:27.415Z"
+        }
+      ]
+    },
     {
       "frontendId": "832",
       "title": "Flipping an Image",
