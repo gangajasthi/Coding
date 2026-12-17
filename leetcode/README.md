@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 19 | 8 | 11 | 0 |
+| 21 | 9 | 12 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 6 |
+| 6 days | 6 days | 8 |
 
 | Date | Problems |
 | --- | ---: |
@@ -21,29 +21,31 @@ Contains topicwise list of solved problems.
 | 2026-12-13 | 1 |
 | 2026-12-14 | 7 |
 | 2026-12-15 | 3 |
+| 2026-12-16 | 1 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 12 | 63% |
-| Math | 9 | 47% |
-| Matrix | 9 | 47% |
-| Binary Search | 2 | 11% |
-| Hash Table | 2 | 11% |
-| Number Theory | 2 | 11% |
-| Simulation | 2 | 11% |
-| Sorting | 2 | 11% |
-| String | 2 | 11% |
-| Two Pointers | 2 | 11% |
+| Array | 13 | 62% |
+| Matrix | 10 | 48% |
+| Math | 9 | 43% |
+| Simulation | 3 | 14% |
+| Sorting | 3 | 14% |
+| Binary Search | 2 | 10% |
+| Bit Manipulation | 2 | 10% |
+| Hash Table | 2 | 10% |
+| Number Theory | 2 | 10% |
+| String | 2 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 13 |
+| [Array](Topics/array/) | 14 |
 | [Binary Search](Topics/binary-search/) | 2 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Enumeration](Topics/enumeration/) | 1 |
@@ -51,16 +53,17 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 2 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Math](Topics/math/) | 10 |
-| [Matrix](Topics/matrix/) | 9 |
+| [Matrix](Topics/matrix/) | 10 |
 | [Number Theory](Topics/number-theory/) | 2 |
 | [Pigeonhole Principle](Topics/pigeonhole-principle/) | 1 |
 | [Primality Test](Topics/primality-test/) | 1 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Sieve Theory](Topics/sieve-theory/) | 1 |
-| [Simulation](Topics/simulation/) | 2 |
+| [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 2 |
+| [Sorting](Topics/sorting/) | 3 |
 | [String](Topics/string/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 2 |
 <!---LeetHub Summary End-->
