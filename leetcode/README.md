@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 21 | 9 | 12 | 0 |
+| 22 | 10 | 12 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 6 days | 8 |
+| 1 days | 6 days | 9 |
 
 | Date | Problems |
 | --- | ---: |
@@ -23,27 +23,28 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 3 |
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 13 | 62% |
-| Matrix | 10 | 48% |
-| Math | 9 | 43% |
+| Array | 14 | 64% |
+| Matrix | 10 | 45% |
+| Math | 9 | 41% |
 | Simulation | 3 | 14% |
 | Sorting | 3 | 14% |
-| Binary Search | 2 | 10% |
-| Bit Manipulation | 2 | 10% |
-| Hash Table | 2 | 10% |
-| Number Theory | 2 | 10% |
-| String | 2 | 10% |
+| String | 3 | 14% |
+| Two Pointers | 3 | 14% |
+| Binary Search | 2 | 9% |
+| Bit Manipulation | 2 | 9% |
+| Hash Table | 2 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 14 |
+| [Array](Topics/array/) | 15 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
@@ -64,6 +65,6 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 3 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 3 |
-| [String](Topics/string/) | 3 |
-| [Two Pointers](Topics/two-pointers/) | 2 |
+| [String](Topics/string/) | 4 |
+| [Two Pointers](Topics/two-pointers/) | 3 |
 <!---LeetHub Summary End-->
