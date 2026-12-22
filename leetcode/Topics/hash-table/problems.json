@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T10:17:30.470Z",
+  "updatedAt": "2026-12-22T10:17:46.132Z",
   "problems": [
     {
       "frontendId": "3",
@@ -64,6 +64,26 @@
           "path": "leetcode/0389-find-the-difference/0389-find-the-difference.py",
           "sha": "4643ad15a38883169efedfaf7d2ec1be550b909d",
           "lastSyncedAt": "2026-12-22T10:16:24.917Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "409",
+      "title": "Longest Palindrome",
+      "slug": "longest-palindrome",
+      "problemName": "0409-longest-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-palindrome/",
+      "folderPath": "leetcode/0409-longest-palindrome/",
+      "readmePath": "leetcode/0409-longest-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0409-longest-palindrome.py",
+          "path": "leetcode/0409-longest-palindrome/0409-longest-palindrome.py",
+          "sha": "77116ca9639b38156ea8af2315e62a8e986bce03",
+          "lastSyncedAt": "2026-12-22T10:17:46.132Z"
         }
       ]
     },
