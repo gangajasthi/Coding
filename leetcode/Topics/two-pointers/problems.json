@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-22T10:23:55.110Z",
+  "updatedAt": "2026-12-22T10:24:34.809Z",
   "problems": [
     {
       "frontendId": "5",
@@ -124,6 +124,26 @@
           "path": "leetcode/0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.py",
           "sha": "75a1dd542dd3f1439fa968ab914b58cc1f81cc52",
           "lastSyncedAt": "2026-12-22T10:21:07.666Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "349",
+      "title": "Intersection of Two Arrays",
+      "slug": "intersection-of-two-arrays",
+      "problemName": "0349-intersection-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-arrays/",
+      "folderPath": "leetcode/0349-intersection-of-two-arrays/",
+      "readmePath": "leetcode/0349-intersection-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0349-intersection-of-two-arrays.py",
+          "path": "leetcode/0349-intersection-of-two-arrays/0349-intersection-of-two-arrays.py",
+          "sha": "61175adb0747f16c1ba2a81c92fab2e173a2ecdb",
+          "lastSyncedAt": "2026-12-22T10:24:34.809Z"
         }
       ]
     },
