@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-22T10:27:59.817Z",
+  "updatedAt": "2026-12-22T10:31:11.620Z",
   "problems": [
     {
       "frontendId": "204",
@@ -84,6 +84,26 @@
           "path": "leetcode/2413-smallest-even-multiple/2413-smallest-even-multiple.py",
           "sha": "45b7181dd0150fc8371bce8e3624a619ad13d493",
           "lastSyncedAt": "2026-12-22T10:22:15.420Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3591",
+      "title": "Check if Any Element Has Prime Frequency",
+      "slug": "check-if-any-element-has-prime-frequency",
+      "problemName": "3591-check-if-any-element-has-prime-frequency",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-any-element-has-prime-frequency/",
+      "folderPath": "leetcode/3591-check-if-any-element-has-prime-frequency/",
+      "readmePath": "leetcode/3591-check-if-any-element-has-prime-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "3591-check-if-any-element-has-prime-frequency.py",
+          "path": "leetcode/3591-check-if-any-element-has-prime-frequency/3591-check-if-any-element-has-prime-frequency.py",
+          "sha": "66c55dd47e3c12de4d648b4a7c0d831deb883f23",
+          "lastSyncedAt": "2026-12-22T10:31:11.620Z"
         }
       ]
     }
