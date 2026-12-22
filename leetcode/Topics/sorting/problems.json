@@ -5,8 +5,28 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-22T10:19:15.470Z",
+  "updatedAt": "2026-12-22T10:20:45.625Z",
   "problems": [
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "leetcode/0049-group-anagrams/",
+      "readmePath": "leetcode/0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0049-group-anagrams.py",
+          "path": "leetcode/0049-group-anagrams/0049-group-anagrams.py",
+          "sha": "6586880e4fb0fe564e10b999b2e45f19e375a910",
+          "lastSyncedAt": "2026-12-22T10:20:45.625Z"
+        }
+      ]
+    },
     {
       "frontendId": "88",
       "title": "Merge Sorted Array",
