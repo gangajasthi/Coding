@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T10:27:26.151Z",
+  "updatedAt": "2026-12-22T10:27:38.208Z",
   "problems": [
     {
       "frontendId": "1",
@@ -624,6 +624,26 @@
           "path": "leetcode/1380-lucky-numbers-in-a-matrix/1380-lucky-numbers-in-a-matrix.py",
           "sha": "d1683227ccdddf69f5f5b890e0729de7372aa3e5",
           "lastSyncedAt": "2026-12-22T10:10:12.748Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1389",
+      "title": "Create Target Array in the Given Order",
+      "slug": "create-target-array-in-the-given-order",
+      "problemName": "1389-create-target-array-in-the-given-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/create-target-array-in-the-given-order/",
+      "folderPath": "leetcode/1389-create-target-array-in-the-given-order/",
+      "readmePath": "leetcode/1389-create-target-array-in-the-given-order/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1389-create-target-array-in-the-given-order.py",
+          "path": "leetcode/1389-create-target-array-in-the-given-order/1389-create-target-array-in-the-given-order.py",
+          "sha": "b00dcd9c205a7c1a440120643d6289ac0ba25481",
+          "lastSyncedAt": "2026-12-22T10:27:38.208Z"
         }
       ]
     },
