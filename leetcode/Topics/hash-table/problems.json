@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T10:16:24.917Z",
+  "updatedAt": "2026-12-22T10:16:40.439Z",
   "problems": [
     {
       "frontendId": "3",
@@ -84,6 +84,26 @@
           "path": "leetcode/1015-smallest-integer-divisible-by-k/1015-smallest-integer-divisible-by-k.py",
           "sha": "8ebc07532044f6b3c7f5028006354a8683893845",
           "lastSyncedAt": "2026-12-22T10:07:46.319Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1763",
+      "title": "Longest Nice Substring",
+      "slug": "longest-nice-substring",
+      "problemName": "1763-longest-nice-substring",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-nice-substring/",
+      "folderPath": "leetcode/1763-longest-nice-substring/",
+      "readmePath": "leetcode/1763-longest-nice-substring/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1763-longest-nice-substring.py",
+          "path": "leetcode/1763-longest-nice-substring/1763-longest-nice-substring.py",
+          "sha": "98a9010809e41b808f833e36fbe3979965e56e35",
+          "lastSyncedAt": "2026-12-22T10:16:40.439Z"
         }
       ]
     }
