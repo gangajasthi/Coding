@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-22T10:09:53.696Z",
+  "updatedAt": "2026-12-22T10:16:24.917Z",
   "problems": [
     {
       "frontendId": "88",
@@ -24,6 +24,26 @@
           "path": "leetcode/0088-merge-sorted-array/0088-merge-sorted-array.py",
           "sha": "7f642df37bee93070d928531359faedacd3ffa09",
           "lastSyncedAt": "2026-12-22T10:07:28.212Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "389",
+      "title": "Find the Difference",
+      "slug": "find-the-difference",
+      "problemName": "0389-find-the-difference",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference/",
+      "folderPath": "leetcode/0389-find-the-difference/",
+      "readmePath": "leetcode/0389-find-the-difference/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0389-find-the-difference.py",
+          "path": "leetcode/0389-find-the-difference/0389-find-the-difference.py",
+          "sha": "4643ad15a38883169efedfaf7d2ec1be550b909d",
+          "lastSyncedAt": "2026-12-22T10:16:24.917Z"
         }
       ]
     },
