@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T10:09:03.315Z",
+  "updatedAt": "2026-12-22T10:09:12.493Z",
   "problems": [
     {
       "frontendId": "48",
@@ -223,7 +223,7 @@
           "filename": "1582-special-positions-in-a-binary-matrix.py",
           "path": "leetcode/1582-special-positions-in-a-binary-matrix/1582-special-positions-in-a-binary-matrix.py",
           "sha": "378f2c1206edc23cbef3ce4179911c65e7555b3e",
-          "lastSyncedAt": "2026-12-14T13:06:16.349Z"
+          "lastSyncedAt": "2026-12-22T10:09:12.493Z"
         }
       ]
     },
