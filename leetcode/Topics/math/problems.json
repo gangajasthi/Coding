@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-22T10:10:18.841Z",
+  "updatedAt": "2026-12-22T10:10:37.488Z",
   "problems": [
     {
       "frontendId": "48",
@@ -123,7 +123,7 @@
           "filename": "0453-minimum-moves-to-equal-array-elements.py",
           "path": "leetcode/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "9904a07494d3789ec9ba8366d88f224b4282a921",
-          "lastSyncedAt": "2026-12-10T10:55:22.288Z"
+          "lastSyncedAt": "2026-12-22T10:10:37.488Z"
         }
       ]
     },
