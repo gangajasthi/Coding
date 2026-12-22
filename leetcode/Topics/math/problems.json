@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-22T10:26:38.815Z",
+  "updatedAt": "2026-12-22T10:27:59.817Z",
   "problems": [
     {
       "frontendId": "9",
@@ -324,6 +324,26 @@
           "path": "leetcode/1523-count-odd-numbers-in-an-interval-range/1523-count-odd-numbers-in-an-interval-range.py",
           "sha": "c9032ed26694b730e8cfb086e08b36e0090660f2",
           "lastSyncedAt": "2026-12-22T10:22:09.138Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1952",
+      "title": "Three Divisors",
+      "slug": "three-divisors",
+      "problemName": "1952-three-divisors",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/three-divisors/",
+      "folderPath": "leetcode/1952-three-divisors/",
+      "readmePath": "leetcode/1952-three-divisors/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1952-three-divisors.py",
+          "path": "leetcode/1952-three-divisors/1952-three-divisors.py",
+          "sha": "5e1b35ddcf0995f55eb90d7189fc6746f12fb70b",
+          "lastSyncedAt": "2026-12-22T10:27:59.817Z"
         }
       ]
     },
