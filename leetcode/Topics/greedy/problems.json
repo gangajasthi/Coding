@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-12-22T10:17:46.132Z",
+  "updatedAt": "2026-12-22T10:23:07.274Z",
   "problems": [
     {
       "frontendId": "409",
@@ -64,6 +64,26 @@
           "path": "leetcode/0738-monotone-increasing-digits/0738-monotone-increasing-digits.py",
           "sha": "3dbc63086d2336a6d22703ad9052ef770e1962e3",
           "lastSyncedAt": "2026-12-22T10:10:43.736Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "769",
+      "title": "Max Chunks To Make Sorted",
+      "slug": "max-chunks-to-make-sorted",
+      "problemName": "0769-max-chunks-to-make-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/max-chunks-to-make-sorted/",
+      "folderPath": "leetcode/0769-max-chunks-to-make-sorted/",
+      "readmePath": "leetcode/0769-max-chunks-to-make-sorted/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0769-max-chunks-to-make-sorted.py",
+          "path": "leetcode/0769-max-chunks-to-make-sorted/0769-max-chunks-to-make-sorted.py",
+          "sha": "90fb7cd46ba6964f8f1e1482bdd4477c9a11cc49",
+          "lastSyncedAt": "2026-12-22T10:23:07.274Z"
         }
       ]
     }
