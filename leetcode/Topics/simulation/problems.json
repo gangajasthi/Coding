@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-22T10:22:44.886Z",
+  "updatedAt": "2026-12-22T10:25:51.110Z",
   "problems": [
     {
       "frontendId": "54",
@@ -144,6 +144,26 @@
           "path": "leetcode/3360-stone-removal-game/3360-stone-removal-game.py",
           "sha": "558190e6c04d94983f0b206f5f7929e094a923e2",
           "lastSyncedAt": "2026-12-22T10:15:40.113Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4065",
+      "title": "Rearrange Array by Removing Distinct Values",
+      "slug": "rearrange-array-by-removing-distinct-values",
+      "problemName": "4065-rearrange-array-by-removing-distinct-values",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-by-removing-distinct-values/",
+      "folderPath": "leetcode/4065-rearrange-array-by-removing-distinct-values/",
+      "readmePath": "leetcode/4065-rearrange-array-by-removing-distinct-values/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4065-rearrange-array-by-removing-distinct-values.py",
+          "path": "leetcode/4065-rearrange-array-by-removing-distinct-values/4065-rearrange-array-by-removing-distinct-values.py",
+          "sha": "83d3182e482f0b3e9de22afc173e7414a7a55c10",
+          "lastSyncedAt": "2026-12-22T10:25:51.110Z"
         }
       ]
     }
