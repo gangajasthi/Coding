@@ -5,8 +5,28 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-22T10:19:00.490Z",
+  "updatedAt": "2026-12-22T10:19:15.470Z",
   "problems": [
+    {
+      "frontendId": "451",
+      "title": "Sort Characters By Frequency",
+      "slug": "sort-characters-by-frequency",
+      "problemName": "0451-sort-characters-by-frequency",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-characters-by-frequency/",
+      "folderPath": "leetcode/0451-sort-characters-by-frequency/",
+      "readmePath": "leetcode/0451-sort-characters-by-frequency/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0451-sort-characters-by-frequency.py",
+          "path": "leetcode/0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.py",
+          "sha": "a1cd58faa117c195a8e3e503a34d47fc56896e1c",
+          "lastSyncedAt": "2026-12-22T10:19:15.470Z"
+        }
+      ]
+    },
     {
       "frontendId": "819",
       "title": "Most Common Word",
