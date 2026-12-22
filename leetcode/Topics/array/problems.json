@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T10:28:17.680Z",
+  "updatedAt": "2026-12-22T10:28:27.624Z",
   "problems": [
     {
       "frontendId": "1",
@@ -684,6 +684,26 @@
           "path": "leetcode/1390-four-divisors/1390-four-divisors.py",
           "sha": "542cf1b490c3b855cc30e78a7e084ed519fb11fe",
           "lastSyncedAt": "2026-12-22T10:26:38.815Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1431",
+      "title": "Kids With the Greatest Number of Candies",
+      "slug": "kids-with-the-greatest-number-of-candies",
+      "problemName": "1431-kids-with-the-greatest-number-of-candies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/",
+      "folderPath": "leetcode/1431-kids-with-the-greatest-number-of-candies/",
+      "readmePath": "leetcode/1431-kids-with-the-greatest-number-of-candies/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1431-kids-with-the-greatest-number-of-candies.py",
+          "path": "leetcode/1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.py",
+          "sha": "73e4423786691a06e89830dfd1763612ba7d463f",
+          "lastSyncedAt": "2026-12-22T10:28:27.624Z"
         }
       ]
     },
