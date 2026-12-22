@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T10:26:14.274Z",
+  "updatedAt": "2026-12-22T10:26:26.192Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "leetcode/0049-group-anagrams/0049-group-anagrams.py",
           "sha": "6586880e4fb0fe564e10b999b2e45f19e375a910",
           "lastSyncedAt": "2026-12-22T10:20:45.625Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "leetcode/0053-maximum-subarray/",
+      "readmePath": "leetcode/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0053-maximum-subarray.py",
+          "path": "leetcode/0053-maximum-subarray/0053-maximum-subarray.py",
+          "sha": "82b1e4278089d6b07b07858f01510316436da22a",
+          "lastSyncedAt": "2026-12-22T10:26:26.192Z"
         }
       ]
     },
