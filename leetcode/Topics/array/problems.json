@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T10:29:39.375Z",
+  "updatedAt": "2026-12-22T10:29:52.050Z",
   "problems": [
     {
       "frontendId": "1",
@@ -804,6 +804,26 @@
           "path": "leetcode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.py",
           "sha": "16b39205cdd4084e2bbcb5060f89ea6745d8ece4",
           "lastSyncedAt": "2026-12-22T10:28:17.680Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1512",
+      "title": "Number of Good Pairs",
+      "slug": "number-of-good-pairs",
+      "problemName": "1512-number-of-good-pairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-good-pairs/",
+      "folderPath": "leetcode/1512-number-of-good-pairs/",
+      "readmePath": "leetcode/1512-number-of-good-pairs/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1512-number-of-good-pairs.py",
+          "path": "leetcode/1512-number-of-good-pairs/1512-number-of-good-pairs.py",
+          "sha": "b1078e7f05a5f29a5dfb58fbf4310fae7803740b",
+          "lastSyncedAt": "2026-12-22T10:29:52.050Z"
         }
       ]
     },
