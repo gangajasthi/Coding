@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-22T10:23:27.532Z",
+  "updatedAt": "2026-12-22T10:28:17.680Z",
   "problems": [
     {
       "frontendId": "724",
@@ -24,6 +24,26 @@
           "path": "leetcode/0724-find-pivot-index/0724-find-pivot-index.py",
           "sha": "f784a0cc7d39400409bc46781f97553cde63913e",
           "lastSyncedAt": "2026-12-22T10:23:27.532Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1480",
+      "title": "Running Sum of 1d Array",
+      "slug": "running-sum-of-1d-array",
+      "problemName": "1480-running-sum-of-1d-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/running-sum-of-1d-array/",
+      "folderPath": "leetcode/1480-running-sum-of-1d-array/",
+      "readmePath": "leetcode/1480-running-sum-of-1d-array/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1480-running-sum-of-1d-array.py",
+          "path": "leetcode/1480-running-sum-of-1d-array/1480-running-sum-of-1d-array.py",
+          "sha": "16b39205cdd4084e2bbcb5060f89ea6745d8ece4",
+          "lastSyncedAt": "2026-12-22T10:28:17.680Z"
         }
       ]
     }
