@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-22T10:25:25.801Z",
+  "updatedAt": "2026-12-22T10:25:38.677Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "leetcode/0205-isomorphic-strings/0205-isomorphic-strings.py",
           "sha": "de4a8901c0ed2fbfd90ecbde9bafb437cbd31951",
           "lastSyncedAt": "2026-12-22T10:20:26.780Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "leetcode/0242-valid-anagram/",
+      "readmePath": "leetcode/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0242-valid-anagram.py",
+          "path": "leetcode/0242-valid-anagram/0242-valid-anagram.py",
+          "sha": "0d0e16ceb97cb541ce95c0904cab1cca56e0b8be",
+          "lastSyncedAt": "2026-12-22T10:25:38.677Z"
         }
       ]
     },
