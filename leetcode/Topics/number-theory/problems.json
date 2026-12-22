@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-15T04:47:47.437Z",
+  "updatedAt": "2026-12-22T10:08:13.585Z",
   "problems": [
     {
       "frontendId": "204",
@@ -43,7 +43,7 @@
           "filename": "1979-find-greatest-common-divisor-of-array.py",
           "path": "leetcode/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.py",
           "sha": "e6608d24cf2914321eef1e9191ac05ca06ab61a6",
-          "lastSyncedAt": "2026-12-15T04:47:47.437Z"
+          "lastSyncedAt": "2026-12-22T10:08:13.585Z"
         }
       ]
     }
