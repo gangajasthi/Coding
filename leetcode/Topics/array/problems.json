@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T10:23:27.532Z",
+  "updatedAt": "2026-12-22T10:23:38.595Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "leetcode/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.py",
           "sha": "9904a07494d3789ec9ba8366d88f224b4282a921",
           "lastSyncedAt": "2026-12-22T10:10:37.488Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "561",
+      "title": "Array Partition",
+      "slug": "array-partition",
+      "problemName": "0561-array-partition",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/array-partition/",
+      "folderPath": "leetcode/0561-array-partition/",
+      "readmePath": "leetcode/0561-array-partition/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0561-array-partition.py",
+          "path": "leetcode/0561-array-partition/0561-array-partition.py",
+          "sha": "ec85848047f78b04a5916ed7b0d8c3e7530e39fa",
+          "lastSyncedAt": "2026-12-22T10:23:38.595Z"
         }
       ]
     },
