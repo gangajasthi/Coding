@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T10:22:30.584Z",
+  "updatedAt": "2026-12-22T10:22:44.886Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "leetcode/0832-flipping-an-image/0832-flipping-an-image.py",
           "sha": "1f7daf77b4202faeabb3ae1a27f8559eb9702d2e",
           "lastSyncedAt": "2026-12-22T10:09:17.148Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "867",
+      "title": "Transpose Matrix",
+      "slug": "transpose-matrix",
+      "problemName": "0867-transpose-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transpose-matrix/",
+      "folderPath": "leetcode/0867-transpose-matrix/",
+      "readmePath": "leetcode/0867-transpose-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0867-transpose-matrix.py",
+          "path": "leetcode/0867-transpose-matrix/0867-transpose-matrix.py",
+          "sha": "c1bf82e3d5f14d00277694558acecf15b2b93e1e",
+          "lastSyncedAt": "2026-12-22T10:22:44.886Z"
         }
       ]
     },
