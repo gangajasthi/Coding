@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-22T10:28:45.899Z",
+  "updatedAt": "2026-12-22T10:28:55.004Z",
   "problems": [
     {
       "frontendId": "9",
@@ -404,6 +404,26 @@
           "path": "leetcode/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.py",
           "sha": "e6608d24cf2914321eef1e9191ac05ca06ab61a6",
           "lastSyncedAt": "2026-12-22T10:08:13.585Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2235",
+      "title": "Add Two Integers",
+      "slug": "add-two-integers",
+      "problemName": "2235-add-two-integers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-two-integers/",
+      "folderPath": "leetcode/2235-add-two-integers/",
+      "readmePath": "leetcode/2235-add-two-integers/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2235-add-two-integers.py",
+          "path": "leetcode/2235-add-two-integers/2235-add-two-integers.py",
+          "sha": "3167e103641be95b5ff53ef99ba2b0102d014453",
+          "lastSyncedAt": "2026-12-22T10:28:55.004Z"
         }
       ]
     },
