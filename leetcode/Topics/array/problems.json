@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T10:31:11.620Z",
+  "updatedAt": "2026-12-22T10:31:53.803Z",
   "problems": [
     {
       "frontendId": "1",
@@ -664,6 +664,26 @@
           "path": "leetcode/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.py",
           "sha": "16f4d915f64ab37865747334fd71f1c23be9e4dc",
           "lastSyncedAt": "2026-12-22T10:24:26.099Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1295",
+      "title": "Find Numbers with Even Number of Digits",
+      "slug": "find-numbers-with-even-number-of-digits",
+      "problemName": "1295-find-numbers-with-even-number-of-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-numbers-with-even-number-of-digits/",
+      "folderPath": "leetcode/1295-find-numbers-with-even-number-of-digits/",
+      "readmePath": "leetcode/1295-find-numbers-with-even-number-of-digits/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1295-find-numbers-with-even-number-of-digits.py",
+          "path": "leetcode/1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.py",
+          "sha": "54d978d4cefcdfaa696f34898851e1d2c941b62a",
+          "lastSyncedAt": "2026-12-22T10:31:53.803Z"
         }
       ]
     },
