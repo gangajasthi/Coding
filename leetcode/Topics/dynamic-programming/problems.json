@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-22T10:10:50.474Z",
+  "updatedAt": "2026-12-22T10:16:58.927Z",
   "problems": [
     {
       "frontendId": "343",
@@ -24,6 +24,26 @@
           "path": "leetcode/0343-integer-break/0343-integer-break.py",
           "sha": "b89566cba1c5a8423427093290bc01c12b686b23",
           "lastSyncedAt": "2026-12-22T10:10:50.474Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "678",
+      "title": "Valid Parenthesis String",
+      "slug": "valid-parenthesis-string",
+      "problemName": "0678-valid-parenthesis-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-parenthesis-string/",
+      "folderPath": "leetcode/0678-valid-parenthesis-string/",
+      "readmePath": "leetcode/0678-valid-parenthesis-string/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0678-valid-parenthesis-string.py",
+          "path": "leetcode/0678-valid-parenthesis-string/0678-valid-parenthesis-string.py",
+          "sha": "6cf1ef0a39af4f359c1fc3b0952f1b4dfc12f98a",
+          "lastSyncedAt": "2026-12-22T10:16:58.927Z"
         }
       ]
     }
