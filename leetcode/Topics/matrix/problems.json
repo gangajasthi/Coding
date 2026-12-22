@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-22T10:20:02.524Z",
+  "updatedAt": "2026-12-22T10:20:15.870Z",
   "problems": [
     {
       "frontendId": "48",
@@ -24,6 +24,26 @@
           "path": "leetcode/0048-rotate-image/0048-rotate-image.py",
           "sha": "405cc1787abd0200cf810e365dd9110abd339112",
           "lastSyncedAt": "2026-12-22T10:08:55.846Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "54",
+      "title": "Spiral Matrix",
+      "slug": "spiral-matrix",
+      "problemName": "0054-spiral-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix/",
+      "folderPath": "leetcode/0054-spiral-matrix/",
+      "readmePath": "leetcode/0054-spiral-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0054-spiral-matrix.py",
+          "path": "leetcode/0054-spiral-matrix/0054-spiral-matrix.py",
+          "sha": "66e5d2b862af3783121f5c41ddd444ea4f8d50b9",
+          "lastSyncedAt": "2026-12-22T10:20:15.870Z"
         }
       ]
     },
