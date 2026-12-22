@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-22T10:23:55.110Z",
+  "updatedAt": "2026-12-22T10:24:26.099Z",
   "problems": [
     {
       "frontendId": "1",
@@ -384,6 +384,26 @@
           "path": "leetcode/0867-transpose-matrix/0867-transpose-matrix.py",
           "sha": "c1bf82e3d5f14d00277694558acecf15b2b93e1e",
           "lastSyncedAt": "2026-12-22T10:22:44.886Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1207",
+      "title": "Unique Number of Occurrences",
+      "slug": "unique-number-of-occurrences",
+      "problemName": "1207-unique-number-of-occurrences",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/unique-number-of-occurrences/",
+      "folderPath": "leetcode/1207-unique-number-of-occurrences/",
+      "readmePath": "leetcode/1207-unique-number-of-occurrences/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1207-unique-number-of-occurrences.py",
+          "path": "leetcode/1207-unique-number-of-occurrences/1207-unique-number-of-occurrences.py",
+          "sha": "16f4d915f64ab37865747334fd71f1c23be9e4dc",
+          "lastSyncedAt": "2026-12-22T10:24:26.099Z"
         }
       ]
     },
