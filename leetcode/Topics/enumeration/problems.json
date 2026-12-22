@@ -5,7 +5,7 @@
     "name": "Enumeration",
     "tagId": "61066"
   },
-  "updatedAt": "2026-12-22T10:27:59.817Z",
+  "updatedAt": "2026-12-22T10:30:55.890Z",
   "problems": [
     {
       "frontendId": "204",
@@ -64,6 +64,26 @@
           "path": "leetcode/2778-sum-of-squares-of-special-elements/2778-sum-of-squares-of-special-elements.py",
           "sha": "05e06c30420ffa067d0656f89bc728e82debd8d9",
           "lastSyncedAt": "2026-12-22T10:18:11.844Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "4056",
+      "title": "Number of Intersecting Interval Pairs I",
+      "slug": "number-of-intersecting-interval-pairs-i",
+      "problemName": "4056-number-of-intersecting-interval-pairs-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-intersecting-interval-pairs-i/",
+      "folderPath": "leetcode/4056-number-of-intersecting-interval-pairs-i/",
+      "readmePath": "leetcode/4056-number-of-intersecting-interval-pairs-i/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "4056-number-of-intersecting-interval-pairs-i.py",
+          "path": "leetcode/4056-number-of-intersecting-interval-pairs-i/4056-number-of-intersecting-interval-pairs-i.py",
+          "sha": "36a4812336ef9080e45a63a7fd97561d2bf2c6be",
+          "lastSyncedAt": "2026-12-22T10:30:55.890Z"
         }
       ]
     }
