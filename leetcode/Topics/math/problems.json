@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-22T10:15:51.103Z",
+  "updatedAt": "2026-12-22T10:16:02.392Z",
   "problems": [
     {
       "frontendId": "48",
@@ -24,6 +24,26 @@
           "path": "leetcode/0048-rotate-image/0048-rotate-image.py",
           "sha": "405cc1787abd0200cf810e365dd9110abd339112",
           "lastSyncedAt": "2026-12-22T10:08:55.846Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "168",
+      "title": "Excel Sheet Column Title",
+      "slug": "excel-sheet-column-title",
+      "problemName": "0168-excel-sheet-column-title",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/excel-sheet-column-title/",
+      "folderPath": "leetcode/0168-excel-sheet-column-title/",
+      "readmePath": "leetcode/0168-excel-sheet-column-title/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0168-excel-sheet-column-title.py",
+          "path": "leetcode/0168-excel-sheet-column-title/0168-excel-sheet-column-title.py",
+          "sha": "37a208ff67b92ef70cd8e38dedcb85bd36da0343",
+          "lastSyncedAt": "2026-12-22T10:16:02.392Z"
         }
       ]
     },
