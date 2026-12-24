@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T09:58:35.046Z",
+  "updatedAt": "2026-12-24T07:30:33.049Z",
   "problems": [
     {
       "frontendId": "1",
@@ -1104,6 +1104,26 @@
           "path": "leetcode/2373-largest-local-values-in-a-matrix/2373-largest-local-values-in-a-matrix.py",
           "sha": "053af61059ecf16bbce0f4c5e4778d3fafebbb57",
           "lastSyncedAt": "2026-12-23T09:58:35.046Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2500",
+      "title": "Delete Greatest Value in Each Row",
+      "slug": "delete-greatest-value-in-each-row",
+      "problemName": "2500-delete-greatest-value-in-each-row",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-greatest-value-in-each-row/",
+      "folderPath": "leetcode/2500-delete-greatest-value-in-each-row/",
+      "readmePath": "leetcode/2500-delete-greatest-value-in-each-row/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2500-delete-greatest-value-in-each-row.py",
+          "path": "leetcode/2500-delete-greatest-value-in-each-row/2500-delete-greatest-value-in-each-row.py",
+          "sha": "d4d62eac96f3576fb5338ef182caf844988125ad",
+          "lastSyncedAt": "2026-12-24T07:30:33.049Z"
         }
       ]
     },
