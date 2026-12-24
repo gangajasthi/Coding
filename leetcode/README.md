@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 110 | 83 | 27 | 0 |
+| 112 | 85 | 27 | 0 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
-| 2026-12-24 | 1 |
+| 2026-12-24 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 62 | 56% |
-| Math | 31 | 28% |
+| Array | 63 | 56% |
+| Math | 32 | 29% |
+| Hash Table | 30 | 27% |
 | String | 30 | 27% |
-| Hash Table | 29 | 26% |
 | Sorting | 23 | 21% |
-| Matrix | 18 | 16% |
+| Matrix | 19 | 17% |
 | Two Pointers | 13 | 12% |
 | Simulation | 12 | 11% |
 | Bit Manipulation | 10 | 9% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 63 |
+| [Array](Topics/array/) | 64 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -59,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 9 |
 | [Counting Sort](Topics/counting-sort/) | 2 |
-| [Database](Topics/database/) | 1 |
+| [Database](Topics/database/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Enumeration](Topics/enumeration/) | 4 |
@@ -67,12 +67,12 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 5 |
-| [Hash Table](Topics/hash-table/) | 29 |
+| [Hash Table](Topics/hash-table/) | 30 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 32 |
-| [Matrix](Topics/matrix/) | 19 |
+| [Math](Topics/math/) | 33 |
+| [Matrix](Topics/matrix/) | 20 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 5 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
