@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 109 | 82 | 27 | 0 |
+| 110 | 83 | 27 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 11 days | 60 |
+| 6 days | 11 days | 61 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-26 | 1 |
 | 2026-12-09 | 2 |
 | 2026-12-10 | 5 |
 | 2026-12-12 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 61 | 56% |
+| Array | 62 | 56% |
 | Math | 31 | 28% |
-| String | 30 | 28% |
-| Hash Table | 29 | 27% |
-| Sorting | 22 | 20% |
-| Matrix | 17 | 16% |
+| String | 30 | 27% |
+| Hash Table | 29 | 26% |
+| Sorting | 23 | 21% |
+| Matrix | 18 | 16% |
 | Two Pointers | 13 | 12% |
-| Simulation | 11 | 10% |
+| Simulation | 12 | 11% |
 | Bit Manipulation | 10 | 9% |
 | Counting | 10 | 9% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 62 |
+| [Array](Topics/array/) | 63 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -68,11 +68,11 @@ Contains topicwise list of solved problems.
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 5 |
 | [Hash Table](Topics/hash-table/) | 29 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 32 |
-| [Matrix](Topics/matrix/) | 18 |
+| [Matrix](Topics/matrix/) | 19 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 5 |
 | [Ordered Set](Topics/ordered-set/) | 1 |
@@ -84,9 +84,9 @@ Contains topicwise list of solved problems.
 | [Queue](Topics/queue/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 3 |
-| [Simulation](Topics/simulation/) | 11 |
+| [Simulation](Topics/simulation/) | 12 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
-| [Sorting](Topics/sorting/) | 22 |
+| [Sorting](Topics/sorting/) | 23 |
 | [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 31 |
 | [String Matching](Topics/string-matching/) | 2 |
