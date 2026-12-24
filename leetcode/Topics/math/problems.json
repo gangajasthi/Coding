@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-22T10:31:53.803Z",
+  "updatedAt": "2026-12-24T09:35:48.500Z",
   "problems": [
     {
       "frontendId": "9",
@@ -604,6 +604,26 @@
           "path": "leetcode/2652-sum-multiples/2652-sum-multiples.py",
           "sha": "0a1acfc800171c372c5a3b0ca2c19accfee5636b",
           "lastSyncedAt": "2026-12-22T10:22:24.271Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2965",
+      "title": "Find Missing and Repeated Values",
+      "slug": "find-missing-and-repeated-values",
+      "problemName": "2965-find-missing-and-repeated-values",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-missing-and-repeated-values/",
+      "folderPath": "leetcode/2965-find-missing-and-repeated-values/",
+      "readmePath": "leetcode/2965-find-missing-and-repeated-values/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "2965-find-missing-and-repeated-values.py",
+          "path": "leetcode/2965-find-missing-and-repeated-values/2965-find-missing-and-repeated-values.py",
+          "sha": "8cfe122d135af4009585437b127f5b24ae803747",
+          "lastSyncedAt": "2026-12-24T09:35:48.500Z"
         }
       ]
     },
