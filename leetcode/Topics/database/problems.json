@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-24T09:56:03.971Z",
+  "updatedAt": "2026-12-25T14:11:59.974Z",
   "problems": [
     {
       "frontendId": "175",
@@ -44,6 +44,26 @@
           "path": "leetcode/0182-duplicate-emails/0182-duplicate-emails.sql",
           "sha": "df3d3eebd5b2699700e58a42c959d8e0cc6301ef",
           "lastSyncedAt": "2026-12-22T10:24:18.152Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "627",
+      "title": "Swap Sex of Employees",
+      "slug": "swap-sex-of-employees",
+      "problemName": "0627-swap-sex-of-employees",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/swap-sex-of-employees/",
+      "folderPath": "leetcode/0627-swap-sex-of-employees/",
+      "readmePath": "leetcode/0627-swap-sex-of-employees/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "0627-swap-sex-of-employees.sql",
+          "path": "leetcode/0627-swap-sex-of-employees/0627-swap-sex-of-employees.sql",
+          "sha": "39e354a9cdb021e5db4f100d00adff382529d6ce",
+          "lastSyncedAt": "2026-12-25T14:11:59.974Z"
         }
       ]
     }
