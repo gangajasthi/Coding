@@ -5,7 +5,7 @@
     "name": "Database",
     "tagId": "61043"
   },
-  "updatedAt": "2026-12-25T14:11:59.974Z",
+  "updatedAt": "2026-12-26T11:49:47.689Z",
   "problems": [
     {
       "frontendId": "175",
@@ -64,6 +64,26 @@
           "path": "leetcode/0627-swap-sex-of-employees/0627-swap-sex-of-employees.sql",
           "sha": "39e354a9cdb021e5db4f100d00adff382529d6ce",
           "lastSyncedAt": "2026-12-25T14:11:59.974Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2356",
+      "title": "Number of Unique Subjects Taught by Each Teacher",
+      "slug": "number-of-unique-subjects-taught-by-each-teacher",
+      "problemName": "2356-number-of-unique-subjects-taught-by-each-teacher",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/",
+      "folderPath": "leetcode/2356-number-of-unique-subjects-taught-by-each-teacher/",
+      "readmePath": "leetcode/2356-number-of-unique-subjects-taught-by-each-teacher/README.md",
+      "solutions": [
+        {
+          "language": "MySQL",
+          "extension": ".sql",
+          "filename": "2356-number-of-unique-subjects-taught-by-each-teacher.sql",
+          "path": "leetcode/2356-number-of-unique-subjects-taught-by-each-teacher/2356-number-of-unique-subjects-taught-by-each-teacher.sql",
+          "sha": "22e5fd1b11940d4e4b26ba92b84e416a14aebe7a",
+          "lastSyncedAt": "2026-12-26T11:49:47.689Z"
         }
       ]
     }
