@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 112 | 85 | 27 | 0 |
+| 114 | 87 | 27 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 11 days | 61 |
+| 8 days | 11 days | 63 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-09 | 2 |
-| 2026-12-10 | 5 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 7 |
@@ -29,18 +27,20 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-24 | 3 |
+| 2026-12-25 | 1 |
+| 2026-12-26 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 63 | 56% |
-| Math | 32 | 29% |
-| Hash Table | 30 | 27% |
-| String | 30 | 27% |
-| Sorting | 23 | 21% |
+| Array | 63 | 55% |
+| Math | 32 | 28% |
+| Hash Table | 30 | 26% |
+| String | 30 | 26% |
+| Sorting | 23 | 20% |
 | Matrix | 19 | 17% |
-| Two Pointers | 13 | 12% |
+| Two Pointers | 13 | 11% |
 | Simulation | 12 | 11% |
 | Bit Manipulation | 10 | 9% |
 | Counting | 10 | 9% |
@@ -59,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 9 |
 | [Counting Sort](Topics/counting-sort/) | 2 |
-| [Database](Topics/database/) | 2 |
+| [Database](Topics/database/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 5 |
 | [Enumeration](Topics/enumeration/) | 4 |
