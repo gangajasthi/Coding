@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 114 | 87 | 27 | 0 |
+| 115 | 88 | 27 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 8 days | 11 days | 63 |
+| 9 days | 11 days | 64 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 7 |
 | 2026-12-15 | 3 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-24 | 3 |
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
+| 2026-12-27 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 63 | 55% |
-| Math | 32 | 28% |
+| Math | 33 | 29% |
+| String | 31 | 27% |
 | Hash Table | 30 | 26% |
-| String | 30 | 26% |
 | Sorting | 23 | 20% |
 | Matrix | 19 | 17% |
+| Simulation | 13 | 11% |
 | Two Pointers | 13 | 11% |
-| Simulation | 12 | 11% |
 | Bit Manipulation | 10 | 9% |
 | Counting | 10 | 9% |
 
@@ -71,7 +71,7 @@ Contains topicwise list of solved problems.
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
-| [Math](Topics/math/) | 33 |
+| [Math](Topics/math/) | 34 |
 | [Matrix](Topics/matrix/) | 20 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 5 |
@@ -84,7 +84,7 @@ Contains topicwise list of solved problems.
 | [Queue](Topics/queue/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 3 |
-| [Simulation](Topics/simulation/) | 12 |
+| [Simulation](Topics/simulation/) | 13 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 23 |
 | [Stack](Topics/stack/) | 3 |
