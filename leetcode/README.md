@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 123 | 94 | 29 | 0 |
+| 124 | 94 | 30 | 0 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
-| 2026-12-28 | 8 |
+| 2026-12-28 | 9 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 68 | 55% |
-| String | 34 | 28% |
+| Array | 69 | 56% |
+| String | 34 | 27% |
 | Math | 33 | 27% |
 | Hash Table | 30 | 24% |
 | Sorting | 25 | 20% |
-| Two Pointers | 21 | 17% |
+| Two Pointers | 22 | 18% |
 | Matrix | 19 | 15% |
-| Simulation | 13 | 11% |
+| Simulation | 13 | 10% |
 | Bit Manipulation | 10 | 8% |
 | Counting | 10 | 8% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 69 |
+| [Array](Topics/array/) | 70 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -91,6 +91,6 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 34 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 21 |
+| [Two Pointers](Topics/two-pointers/) | 22 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
