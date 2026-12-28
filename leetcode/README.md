@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 122 | 94 | 28 | 0 |
+| 123 | 94 | 29 | 0 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
-| 2026-12-28 | 7 |
+| 2026-12-28 | 8 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 67 | 55% |
+| Array | 68 | 55% |
 | String | 34 | 28% |
 | Math | 33 | 27% |
-| Hash Table | 30 | 25% |
-| Sorting | 24 | 20% |
-| Two Pointers | 20 | 16% |
-| Matrix | 19 | 16% |
+| Hash Table | 30 | 24% |
+| Sorting | 25 | 20% |
+| Two Pointers | 21 | 17% |
+| Matrix | 19 | 15% |
 | Simulation | 13 | 11% |
 | Bit Manipulation | 10 | 8% |
 | Counting | 10 | 8% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 68 |
+| [Array](Topics/array/) | 69 |
 | [Binary Search](Topics/binary-search/) | 7 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -86,11 +86,11 @@ Contains topicwise list of solved problems.
 | [Sieve Theory](Topics/sieve-theory/) | 3 |
 | [Simulation](Topics/simulation/) | 13 |
 | [Sliding Window](Topics/sliding-window/) | 4 |
-| [Sorting](Topics/sorting/) | 24 |
+| [Sorting](Topics/sorting/) | 25 |
 | [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 34 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 20 |
+| [Two Pointers](Topics/two-pointers/) | 21 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
