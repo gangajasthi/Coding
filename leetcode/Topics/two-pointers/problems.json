@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-28T09:13:49.518Z",
+  "updatedAt": "2026-12-28T09:45:01.650Z",
   "problems": [
     {
       "frontendId": "5",
@@ -224,6 +224,26 @@
           "path": "leetcode/0633-sum-of-square-numbers/0633-sum-of-square-numbers.py",
           "sha": "9e760b3d6160691893fb8ee2c3d8471818a68e70",
           "lastSyncedAt": "2026-12-22T10:10:18.841Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "680",
+      "title": "Valid Palindrome II",
+      "slug": "valid-palindrome-ii",
+      "problemName": "0680-valid-palindrome-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome-ii/",
+      "folderPath": "leetcode/0680-valid-palindrome-ii/",
+      "readmePath": "leetcode/0680-valid-palindrome-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0680-valid-palindrome-ii.py",
+          "path": "leetcode/0680-valid-palindrome-ii/0680-valid-palindrome-ii.py",
+          "sha": "282a558bdcf46f7cafe1ec940c4e496cfabd41a3",
+          "lastSyncedAt": "2026-12-28T09:45:01.650Z"
         }
       ]
     },
