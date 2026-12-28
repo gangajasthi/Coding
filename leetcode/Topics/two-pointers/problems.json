@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-28T10:38:21.224Z",
+  "updatedAt": "2026-12-28T10:48:37.988Z",
   "problems": [
     {
       "frontendId": "5",
@@ -63,7 +63,7 @@
           "filename": "0026-remove-duplicates-from-sorted-array.py",
           "path": "leetcode/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py",
           "sha": "de35ab8f01b4b8252baba5a3d1faeb1636081541",
-          "lastSyncedAt": "2026-12-28T10:38:21.224Z"
+          "lastSyncedAt": "2026-12-28T10:48:37.988Z"
         }
       ]
     },
