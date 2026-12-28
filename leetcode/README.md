@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 117 | 90 | 27 | 0 |
+| 118 | 91 | 27 | 0 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
-| 2026-12-28 | 2 |
+| 2026-12-28 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 63 | 54% |
+| Array | 63 | 53% |
+| String | 34 | 29% |
 | Math | 33 | 28% |
-| String | 33 | 28% |
-| Hash Table | 30 | 26% |
-| Sorting | 23 | 20% |
+| Hash Table | 30 | 25% |
+| Sorting | 23 | 19% |
 | Matrix | 19 | 16% |
-| Two Pointers | 15 | 13% |
+| Two Pointers | 16 | 14% |
 | Simulation | 13 | 11% |
-| Bit Manipulation | 10 | 9% |
-| Counting | 10 | 9% |
+| Bit Manipulation | 10 | 8% |
+| Counting | 10 | 8% |
 
 ## Topics
 
@@ -88,9 +88,9 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 23 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 33 |
+| [String](Topics/string/) | 34 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 16 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
