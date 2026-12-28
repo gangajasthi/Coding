@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-28T13:00:17.380Z",
+  "updatedAt": "2026-12-28T13:06:25.435Z",
   "problems": [
     {
       "frontendId": "15",
@@ -44,6 +44,26 @@
           "path": "leetcode/0016-3sum-closest/0016-3sum-closest.py",
           "sha": "98a14191701173fd1e961316de3166294d9d9a94",
           "lastSyncedAt": "2026-12-22T13:53:08.631Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "18",
+      "title": "4Sum",
+      "slug": "4sum",
+      "problemName": "0018-4sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/4sum/",
+      "folderPath": "leetcode/0018-4sum/",
+      "readmePath": "leetcode/0018-4sum/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0018-4sum.py",
+          "path": "leetcode/0018-4sum/0018-4sum.py",
+          "sha": "cef59432c5be9b9e1b428259a8a9cbcb5c8e9960",
+          "lastSyncedAt": "2026-12-28T13:06:25.435Z"
         }
       ]
     },
