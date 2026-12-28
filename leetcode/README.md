@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 116 | 89 | 27 | 0 |
+| 117 | 90 | 27 | 0 |
 
 ## Activity
 
@@ -28,7 +28,7 @@ Contains topicwise list of solved problems.
 | 2026-12-25 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-27 | 1 |
-| 2026-12-28 | 1 |
+| 2026-12-28 | 2 |
 
 ## Top Tags
 
@@ -36,11 +36,11 @@ Contains topicwise list of solved problems.
 | --- | ---: | ---: |
 | Array | 63 | 54% |
 | Math | 33 | 28% |
-| String | 32 | 28% |
+| String | 33 | 28% |
 | Hash Table | 30 | 26% |
 | Sorting | 23 | 20% |
 | Matrix | 19 | 16% |
-| Two Pointers | 14 | 12% |
+| Two Pointers | 15 | 13% |
 | Simulation | 13 | 11% |
 | Bit Manipulation | 10 | 9% |
 | Counting | 10 | 9% |
@@ -66,7 +66,7 @@ Contains topicwise list of solved problems.
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
-| [Greedy](Topics/greedy/) | 5 |
+| [Greedy](Topics/greedy/) | 6 |
 | [Hash Table](Topics/hash-table/) | 30 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
@@ -88,9 +88,9 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 23 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 32 |
+| [String](Topics/string/) | 33 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 14 |
+| [Two Pointers](Topics/two-pointers/) | 15 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
