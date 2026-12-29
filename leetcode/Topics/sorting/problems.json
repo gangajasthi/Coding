@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-29T10:09:21.094Z",
+  "updatedAt": "2026-12-29T10:40:08.164Z",
   "problems": [
     {
       "frontendId": "15",
@@ -364,6 +364,26 @@
           "path": "leetcode/0905-sort-array-by-parity/0905-sort-array-by-parity.py",
           "sha": "70364e7b99fac211ec9058216ff4bd94476ce419",
           "lastSyncedAt": "2026-12-29T10:09:21.094Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "922",
+      "title": "Sort Array By Parity II",
+      "slug": "sort-array-by-parity-ii",
+      "problemName": "0922-sort-array-by-parity-ii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity-ii/",
+      "folderPath": "leetcode/0922-sort-array-by-parity-ii/",
+      "readmePath": "leetcode/0922-sort-array-by-parity-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0922-sort-array-by-parity-ii.py",
+          "path": "leetcode/0922-sort-array-by-parity-ii/0922-sort-array-by-parity-ii.py",
+          "sha": "4a0ddd9d9c0d5d72faa5c2bf024e3fbfa27ac726",
+          "lastSyncedAt": "2026-12-29T10:40:08.164Z"
         }
       ]
     },
