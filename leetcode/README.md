@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 129 | 98 | 31 | 0 |
+| 130 | 99 | 31 | 0 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 1 |
 | 2026-12-28 | 9 |
 | 2026-12-29 | 2 |
-| 2026-12-30 | 3 |
+| 2026-12-30 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 71 | 55% |
-| String | 37 | 29% |
-| Math | 33 | 26% |
+| String | 38 | 29% |
+| Math | 33 | 25% |
 | Hash Table | 32 | 25% |
 | Sorting | 27 | 21% |
 | Two Pointers | 25 | 19% |
 | Matrix | 19 | 15% |
 | Simulation | 13 | 10% |
-| Counting | 11 | 9% |
+| Counting | 11 | 8% |
 | Bit Manipulation | 10 | 8% |
 
 ## Topics
@@ -69,7 +69,7 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 6 |
 | [Hash Table](Topics/hash-table/) | 32 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
-| [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
+| [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
 | [Math](Topics/math/) | 34 |
 | [Matrix](Topics/matrix/) | 20 |
@@ -88,9 +88,9 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 27 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 37 |
-| [String Matching](Topics/string-matching/) | 2 |
+| [String](Topics/string/) | 38 |
+| [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 25 |
-| [Z Algorithm](Topics/z-algorithm/) | 1 |
+| [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
