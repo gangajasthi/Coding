@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 126 | 96 | 30 | 0 |
+| 127 | 96 | 31 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 11 days | 11 days | 66 |
+| 12 days | 12 days | 67 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-15 | 3 |
 | 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-19 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 1 |
 | 2026-12-28 | 9 |
 | 2026-12-29 | 2 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 71 | 56% |
-| String | 34 | 27% |
+| String | 35 | 28% |
 | Math | 33 | 26% |
-| Hash Table | 30 | 24% |
+| Hash Table | 31 | 24% |
 | Sorting | 27 | 21% |
 | Two Pointers | 24 | 19% |
 | Matrix | 19 | 15% |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 6 |
-| [Hash Table](Topics/hash-table/) | 30 |
+| [Hash Table](Topics/hash-table/) | 31 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -85,10 +85,10 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 3 |
 | [Simulation](Topics/simulation/) | 13 |
-| [Sliding Window](Topics/sliding-window/) | 4 |
+| [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 27 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 34 |
+| [String](Topics/string/) | 35 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 24 |
