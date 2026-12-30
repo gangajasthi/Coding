@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-30T09:43:41.150Z",
+  "updatedAt": "2026-12-30T09:57:19.159Z",
   "problems": [
     {
       "frontendId": "3",
@@ -464,6 +464,26 @@
           "path": "leetcode/0451-sort-characters-by-frequency/0451-sort-characters-by-frequency.py",
           "sha": "a1cd58faa117c195a8e3e503a34d47fc56896e1c",
           "lastSyncedAt": "2026-12-22T10:19:15.470Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "459",
+      "title": "Repeated Substring Pattern",
+      "slug": "repeated-substring-pattern",
+      "problemName": "0459-repeated-substring-pattern",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/repeated-substring-pattern/",
+      "folderPath": "leetcode/0459-repeated-substring-pattern/",
+      "readmePath": "leetcode/0459-repeated-substring-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0459-repeated-substring-pattern.py",
+          "path": "leetcode/0459-repeated-substring-pattern/0459-repeated-substring-pattern.py",
+          "sha": "637aa92844b56241c5f898c583decff332facdaf",
+          "lastSyncedAt": "2026-12-30T09:57:19.159Z"
         }
       ]
     },
