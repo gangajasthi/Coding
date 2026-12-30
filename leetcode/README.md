@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 127 | 96 | 31 | 0 |
+| 128 | 97 | 31 | 0 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 1 |
 | 2026-12-28 | 9 |
 | 2026-12-29 | 2 |
-| 2026-12-30 | 1 |
+| 2026-12-30 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 71 | 56% |
-| String | 35 | 28% |
+| Array | 71 | 55% |
+| String | 36 | 28% |
 | Math | 33 | 26% |
 | Hash Table | 31 | 24% |
 | Sorting | 27 | 21% |
-| Two Pointers | 24 | 19% |
+| Two Pointers | 25 | 20% |
 | Matrix | 19 | 15% |
 | Simulation | 13 | 10% |
 | Bit Manipulation | 10 | 8% |
@@ -61,7 +61,7 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 2 |
 | [Database](Topics/database/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 5 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Enumeration](Topics/enumeration/) | 4 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
@@ -88,9 +88,9 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 27 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 35 |
+| [String](Topics/string/) | 36 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 24 |
+| [Two Pointers](Topics/two-pointers/) | 25 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
