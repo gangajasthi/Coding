@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 128 | 97 | 31 | 0 |
+| 129 | 98 | 31 | 0 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-27 | 1 |
 | 2026-12-28 | 9 |
 | 2026-12-29 | 2 |
-| 2026-12-30 | 2 |
+| 2026-12-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
 | Array | 71 | 55% |
-| String | 36 | 28% |
+| String | 37 | 29% |
 | Math | 33 | 26% |
-| Hash Table | 31 | 24% |
+| Hash Table | 32 | 25% |
 | Sorting | 27 | 21% |
-| Two Pointers | 25 | 20% |
+| Two Pointers | 25 | 19% |
 | Matrix | 19 | 15% |
 | Simulation | 13 | 10% |
+| Counting | 11 | 9% |
 | Bit Manipulation | 10 | 8% |
-| Counting | 10 | 8% |
 
 ## Topics
 
@@ -57,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
-| [Counting](Topics/counting/) | 9 |
+| [Counting](Topics/counting/) | 10 |
 | [Counting Sort](Topics/counting-sort/) | 2 |
 | [Database](Topics/database/) | 4 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 6 |
-| [Hash Table](Topics/hash-table/) | 31 |
+| [Hash Table](Topics/hash-table/) | 32 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -88,7 +88,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 27 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 36 |
+| [String](Topics/string/) | 37 |
 | [String Matching](Topics/string-matching/) | 2 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 25 |
