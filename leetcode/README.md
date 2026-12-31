@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 130 | 99 | 31 | 0 |
+| 131 | 100 | 31 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 12 days | 12 days | 67 |
+| 13 days | 13 days | 68 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-16 | 1 |
 | 2026-12-17 | 1 |
 | 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 9 |
 | 2026-12-29 | 2 |
 | 2026-12-30 | 4 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 71 | 55% |
+| Array | 71 | 54% |
 | String | 38 | 29% |
 | Math | 33 | 25% |
-| Hash Table | 32 | 25% |
+| Hash Table | 32 | 24% |
 | Sorting | 27 | 21% |
 | Two Pointers | 25 | 19% |
 | Matrix | 19 | 15% |
@@ -65,6 +65,7 @@ Contains topicwise list of solved problems.
 | [Enumeration](Topics/enumeration/) | 4 |
 | [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
+| [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 6 |
 | [Hash Table](Topics/hash-table/) | 32 |
