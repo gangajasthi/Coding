@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "geometry",
+    "name": "Geometry",
+    "tagId": "38"
+  },
+  "updatedAt": "2026-12-31T10:01:55.950Z",
+  "problems": [
+    {
+      "frontendId": "1030",
+      "title": "Matrix Cells in Distance Order",
+      "slug": "matrix-cells-in-distance-order",
+      "problemName": "1030-matrix-cells-in-distance-order",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-cells-in-distance-order/",
+      "folderPath": "leetcode/1030-matrix-cells-in-distance-order/",
+      "readmePath": "leetcode/1030-matrix-cells-in-distance-order/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1030-matrix-cells-in-distance-order.py",
+          "path": "leetcode/1030-matrix-cells-in-distance-order/1030-matrix-cells-in-distance-order.py",
+          "sha": "ede6f7b7b4a9bab615e226eeb860edfe1519fe04",
+          "lastSyncedAt": "2026-12-31T10:01:55.950Z"
+        }
+      ]
+    }
+  ]
+}
