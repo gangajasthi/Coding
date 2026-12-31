@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-29T10:40:08.164Z",
+  "updatedAt": "2026-12-31T09:23:27.455Z",
   "problems": [
     {
       "frontendId": "15",
@@ -404,6 +404,26 @@
           "path": "leetcode/1329-sort-the-matrix-diagonally/1329-sort-the-matrix-diagonally.py",
           "sha": "ac5f5db5ea5422072e90caa25ec3dd68b8a16d91",
           "lastSyncedAt": "2026-12-22T10:09:53.696Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1337",
+      "title": "The K Weakest Rows in a Matrix",
+      "slug": "the-k-weakest-rows-in-a-matrix",
+      "problemName": "1337-the-k-weakest-rows-in-a-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/",
+      "folderPath": "leetcode/1337-the-k-weakest-rows-in-a-matrix/",
+      "readmePath": "leetcode/1337-the-k-weakest-rows-in-a-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1337-the-k-weakest-rows-in-a-matrix.py",
+          "path": "leetcode/1337-the-k-weakest-rows-in-a-matrix/1337-the-k-weakest-rows-in-a-matrix.py",
+          "sha": "0f8e3754cf7bd00fb67893de498eb3499fb06496",
+          "lastSyncedAt": "2026-12-31T09:23:27.455Z"
         }
       ]
     },
