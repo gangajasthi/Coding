@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-22T10:30:55.890Z",
+  "updatedAt": "2026-12-31T09:23:27.455Z",
   "problems": [
     {
       "frontendId": "74",
@@ -84,6 +84,26 @@
           "path": "leetcode/0633-sum-of-square-numbers/0633-sum-of-square-numbers.py",
           "sha": "9e760b3d6160691893fb8ee2c3d8471818a68e70",
           "lastSyncedAt": "2026-12-22T10:10:18.841Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1337",
+      "title": "The K Weakest Rows in a Matrix",
+      "slug": "the-k-weakest-rows-in-a-matrix",
+      "problemName": "1337-the-k-weakest-rows-in-a-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/the-k-weakest-rows-in-a-matrix/",
+      "folderPath": "leetcode/1337-the-k-weakest-rows-in-a-matrix/",
+      "readmePath": "leetcode/1337-the-k-weakest-rows-in-a-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1337-the-k-weakest-rows-in-a-matrix.py",
+          "path": "leetcode/1337-the-k-weakest-rows-in-a-matrix/1337-the-k-weakest-rows-in-a-matrix.py",
+          "sha": "0f8e3754cf7bd00fb67893de498eb3499fb06496",
+          "lastSyncedAt": "2026-12-31T09:23:27.455Z"
         }
       ]
     },
