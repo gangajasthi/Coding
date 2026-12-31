@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 133 | 102 | 31 | 0 |
+| 134 | 102 | 32 | 0 |
 
 ## Activity
 
@@ -28,34 +28,35 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 9 |
 | 2026-12-29 | 2 |
 | 2026-12-30 | 4 |
-| 2026-12-31 | 3 |
+| 2026-12-31 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 73 | 55% |
-| String | 38 | 29% |
-| Math | 34 | 26% |
+| Array | 74 | 55% |
+| String | 38 | 28% |
+| Math | 34 | 25% |
 | Hash Table | 32 | 24% |
-| Sorting | 29 | 22% |
-| Two Pointers | 25 | 19% |
+| Sorting | 30 | 22% |
+| Two Pointers | 26 | 19% |
 | Matrix | 21 | 16% |
 | Simulation | 13 | 10% |
 | Counting | 11 | 8% |
-| Bit Manipulation | 10 | 8% |
+| Bit Manipulation | 10 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 74 |
+| [Array](Topics/array/) | 75 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 2 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
+| [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 10 |
 | [Counting Sort](Topics/counting-sort/) | 2 |
@@ -84,15 +85,16 @@ Contains topicwise list of solved problems.
 | [Prime Factorization](Topics/prime-factorization/) | 2 |
 | [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
 | [Queue](Topics/queue/) | 1 |
+| [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 3 |
 | [Simulation](Topics/simulation/) | 13 |
 | [Sliding Window](Topics/sliding-window/) | 5 |
-| [Sorting](Topics/sorting/) | 29 |
+| [Sorting](Topics/sorting/) | 30 |
 | [Stack](Topics/stack/) | 3 |
 | [String](Topics/string/) | 38 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 25 |
+| [Two Pointers](Topics/two-pointers/) | 26 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
