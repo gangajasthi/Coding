@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 134 | 102 | 32 | 0 |
+| 136 | 103 | 33 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 13 days | 13 days | 68 |
+| 15 days | 15 days | 70 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-17 | 1 |
-| 2026-12-19 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
@@ -29,18 +27,20 @@ Contains topicwise list of solved problems.
 | 2026-12-29 | 2 |
 | 2026-12-30 | 4 |
 | 2026-12-31 | 4 |
+| 2027-01-01 | 1 |
+| 2027-01-02 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 74 | 55% |
-| String | 38 | 28% |
+| Array | 76 | 56% |
+| String | 39 | 29% |
 | Math | 34 | 25% |
-| Hash Table | 32 | 24% |
+| Hash Table | 33 | 24% |
 | Sorting | 30 | 22% |
-| Two Pointers | 26 | 19% |
-| Matrix | 21 | 16% |
+| Two Pointers | 27 | 20% |
+| Matrix | 21 | 15% |
 | Simulation | 13 | 10% |
 | Counting | 11 | 8% |
 | Bit Manipulation | 10 | 7% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 75 |
+| [Array](Topics/array/) | 77 |
 | [Binary Search](Topics/binary-search/) | 8 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 10 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -70,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 6 |
-| [Hash Table](Topics/hash-table/) | 32 |
+| [Hash Table](Topics/hash-table/) | 33 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -89,12 +89,12 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 3 |
 | [Sieve Theory](Topics/sieve-theory/) | 3 |
 | [Simulation](Topics/simulation/) | 13 |
-| [Sliding Window](Topics/sliding-window/) | 5 |
+| [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 30 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 38 |
+| [String](Topics/string/) | 39 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 26 |
+| [Two Pointers](Topics/two-pointers/) | 27 |
 | [Z Algorithm](Topics/z-algorithm/) | 2 |
 <!---LeetHub Summary End-->
