@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 136 | 103 | 33 | 0 |
+| 137 | 104 | 33 | 0 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-30 | 4 |
 | 2026-12-31 | 4 |
 | 2027-01-01 | 1 |
-| 2027-01-02 | 1 |
+| 2027-01-02 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 76 | 56% |
-| String | 39 | 29% |
+| Array | 76 | 55% |
+| String | 40 | 29% |
+| Hash Table | 34 | 25% |
 | Math | 34 | 25% |
-| Hash Table | 33 | 24% |
 | Sorting | 30 | 22% |
 | Two Pointers | 27 | 20% |
 | Matrix | 21 | 15% |
-| Simulation | 13 | 10% |
+| Simulation | 13 | 9% |
 | Counting | 11 | 8% |
 | Bit Manipulation | 10 | 7% |
 
@@ -70,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Graph Theory](Topics/graph/) | 1 |
 | [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 6 |
-| [Hash Table](Topics/hash-table/) | 33 |
+| [Hash Table](Topics/hash-table/) | 34 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 2 |
 | [Manacher](Topics/manacher/) | 1 |
@@ -92,7 +92,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 30 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 39 |
+| [String](Topics/string/) | 40 |
 | [String Matching](Topics/string-matching/) | 3 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 27 |
